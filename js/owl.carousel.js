@@ -183,7 +183,7 @@ if ( typeof Object.create !== "function" ) {
 			base.$elem.find(".owl-wrapper").wrap("<div class=\"owl-wrapper-outer\">");
 			base.wrapperOuter = base.$elem.find(".owl-wrapper-outer");
 			base.$elem.css("display","block");
-		},
+		}, //images call the html function.
 
 		baseClass : function(){
 			var base = this;
